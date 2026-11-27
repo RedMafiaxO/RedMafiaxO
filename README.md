@@ -1,16 +1,104 @@
-<h1 align="center">Hi 👋, I'm Manitha Wijerathna</h1>
-<h3 align="center">Lead Engineer in RREX Development</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=redmafiaxo&label=Profile%20views&color=0e75b6&style=flat" alt="redmafiaxo" /> </p>
+<!-- Animated Hero Banner -->
+<img src="./assets/header.svg" width="100%" alt="Manitha Wijerathna - Lead Engineer in RREX Development" />
 
-- This is my Web Site [https://www.imcodem.online/](https://www.imcodem.online/)
+<br/><br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://fb.com/https://www.facebook.com/mmwijerathna/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/mmwijerathna/" height="30" width="40" /></a>
-<a href="https://discord.gg/https://discord.gg/aUgjEFKFCu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discord.gg/aUgjEFKFCu" height="30" width="40" /></a>
+<!-- Animated Typing Header -->
+<a href="https://www.imcodem.online/" target="_blank">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=08D9D6&center=true&vCenter=true&multiline=false&repeat=true&width=650&height=45&lines=Hi+%F0%9F%91%8B%2C+I'm+Manitha+Wijerathna;Lead+Engineer+%40+RREX+Development;Building+Web%2C+Mobile%2C+Games+%26+IoT;Visit+my+website+%E2%86%92+imcodem.online" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<!-- Profile Views & Social Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=redmafiaxo&label=Profile%20Views&color=ff2e63&style=for-the-badge" alt="Profile views" />
+  <a href="https://www.imcodem.online/" target="_blank">
+    <img src="https://img.shields.io/badge/Website-imcodem.online-08D9D6?style=for-the-badge&logo=google-chrome&logoColor=0D1117" alt="Website" />
+  </a>
+  <a href="https://www.facebook.com/mmwijerathna/" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://discord.gg/aUgjEFKFCu" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+<img src="./assets/divider.svg" width="100%" alt="divider" />
 
+</div>
+
+## ⚡ About Me
+
+- 🚀 **Lead Engineer** at **RREX Development**
+- 🌐 **Portfolio / Website:** [https://www.imcodem.online/](https://www.imcodem.online/)
+- 💻 Building across **Full-Stack Web, Mobile Apps, Desktop, Game Dev, 3D & Embedded Systems**
+- 🤝 Always open to collaborating on cool software, game, or hardware projects
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="divider" />
+</div>
+
+## 🛠️ Languages & Tools
+
+<div align="center">
+
+### 💻 Programming Languages
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,ts,py,php,html,css&theme=dark" alt="Programming Languages" />
+</a>
+
+### 🎨 Frontend, Mobile & Desktop
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=react,vue,flutter,android,electron,tailwind,sass&theme=dark" alt="Frontend Mobile Desktop" />
+</a>
+
+<p align="center">
+  <a href="https://reactnative.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  </a>
+  <a href="https://www.framer.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer" />
+  </a>
+</p>
+
+### ⚙️ Backend, Cloud & Databases
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=nodejs,dotnet,mongodb,mysql,gcp,linux&theme=dark" alt="Backend Cloud Databases" />
+</a>
+
+### 🎮 Game Dev, 3D, Design & Hardware
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=unity,unreal,blender,figma,ps,arduino&theme=dark" alt="Game Dev 3D Design Hardware" />
+</a>
+
+<br/>
+<img src="./assets/divider.svg" width="100%" alt="divider" />
+
+</div>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=RedMafiaxO&show_icons=true&theme=tokyonight&bg_color=0D1117&title_color=FF2E63&icon_color=08D9D6&text_color=C9D1D9&hide_border=true" alt="RedMafiaxO's GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RedMafiaxO&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=FF2E63&text_color=C9D1D9&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=RedMafiaxO&theme=tokyonight&background=0D1117&ring=FF2E63&fire=FF2E63&currStreakLabel=08D9D6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=RedMafiaxO&bg_color=0D1117&color=C9D1D9&line=FF2E63&point=08D9D6&area=true&area_color=FF2E63&hide_border=true" alt="Contribution Activity Graph" />
+</p>
+
+<br/>
+
+<!-- Animated Footer Wave -->
+<img src="./assets/footer.svg" width="100%" alt="Footer Wave" />
+
+</div>

@@ -1,0 +1,45 @@
+<svg width="1000" height="90" viewBox="0 0 1000 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#08D9D6" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#9D4EDD" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FF2E63" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="fWave2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E63" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#08D9D6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#9D4EDD" stop-opacity="0.25"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect width="1000" height="90" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes fw1 {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-500px); }
+    }
+    @keyframes fw2 {
+      0% { transform: translateX(-500px); }
+      100% { transform: translateX(0); }
+    }
+    .w1 { animation: fw1 10s linear infinite; }
+    .w2 { animation: fw2 14s linear infinite; }
+    .ftxt {
+      font-family: 'SFMono-Regular', Consolas, Menlo, monospace;
+      font-size: 13px;
+      fill: #E6EDF3;
+      letter-spacing: 0.8px;
+    }
+  </style>
+  <g clip-path="url(#fClip)">
+    <rect width="1000" height="90" fill="#0D1117"/>
+    <g class="w2">
+      <path d="M0 30 Q 125 60, 250 30 T 500 30 T 750 30 T 1000 30 T 1250 30 T 1500 30 L 1500 90 L 0 90 Z" fill="url(#fWave2)"/>
+    </g>
+    <g class="w1">
+      <path d="M0 40 Q 125 12, 250 40 T 500 40 T 750 40 T 1000 40 T 1250 40 T 1500 40 L 1500 90 L 0 90 Z" fill="url(#fWave1)"/>
+    </g>
+    <text x="500" y="56" text-anchor="middle" class="ftxt">Thanks for visiting! Let's build something awesome together ⚡</text>
+  </g>
+</svg>
